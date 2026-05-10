@@ -1,0 +1,19 @@
+# Generated outputs
+*.pkl
+*.xlsx
+
+# Caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+cache/
+.DS_Store
+
+# IDE / env
+.idea/
+.vscode/
+.venv/
+venv/
+
+# Course materials (lecturer PDFs are not redistributed)
+*.pdf
